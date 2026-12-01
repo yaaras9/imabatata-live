@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אמא בטטה LIVE · 16.2 · ערב של השראה, ידע ותנועה</title>
+<meta name="description" content="ערב אחד לקהילת אמא בטטה: הרצאות בסגנון TED על תזונה וכושר, כלים להצלחה לאורך זמן, וסיום אנרגטי ב-Drums Alive. יום שלישי, 16 בפברואר 2027.">
+<meta property="og:title" content="אמא בטטה LIVE · 16.2">
+<meta property="og:description" content="ערב של השראה, ידע ותנועה לנשים שבוחרות לזוז.">
+<meta property="og:image" content="potato-active.jpg">
+<meta property="og:locale" content="he_IL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FBFCFA; --ink:#141414; --red:#D4182A; --red-dark:#A9101F;
+    --muted:#5b5b5b; --line:#e7e7e3; --card:#ffffff; --orange:#E07A3A; --green:#4E8A6B;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Rubik",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .display{font-family:"Karantina","Rubik",sans-serif;font-weight:700;line-height:.95;letter-spacing:.5px;margin:0}
+  .r{color:var(--red)}
+  .todo{background:#FFF1A8;border-radius:4px;padding:0 6px;font-weight:700}
+
+  /* top strip */
+  .strip{background:var(--red);color:#fff;text-align:center;font-family:"Karantina",sans-serif;font-size:26px;padding:8px 12px;letter-spacing:.5px}
+  .strip small{font-family:"Rubik";font-size:13px;font-weight:800;letter-spacing:2px;opacity:.9;margin-inline-start:10px}
+
+  /* hero */
+  .hero{padding:56px 0 40px}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:36px;align-items:center}
+  .eyebrow{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:4px 14px;font-weight:700;font-size:15px;margin-bottom:18px}
+  .hero h1{font-size:clamp(64px,11vw,128px)}
+  .hero h1 .live{display:inline-block;background:var(--red);color:#fff;padding:0 14px 4px;border-radius:6px;transform:rotate(-2deg);margin-inline-start:6px}
+  .hero .lead{font-size:clamp(20px,2.4vw,24px);font-weight:500;margin:20px 0 26px;max-width:30ch}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:700;font-size:16px}
+  .chip b{color:var(--red)}
+  .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:20px;padding:16px 34px;border-radius:999px;box-shadow:0 8px 0 var(--red-dark);transition:transform .12s, box-shadow .12s}
+  .btn:hover{transform:translateY(2px);box-shadow:0 6px 0 var(--red-dark)}
+  .btn:active{transform:translateY(6px);box-shadow:0 2px 0 var(--red-dark)}
+  .btn.ghost{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px;font-size:18px}
+  .hero-art{position:relative}
+  .hero-art .blob{position:absolute;inset:6% 4% 0;background:#F3E6DA;border-radius:46% 54% 42% 58%/55% 45% 55% 45%}
+  .hero-art img{position:relative;width:100%;mix-blend-mode:multiply}
+
+  /* countdown */
+  .count{display:flex;gap:10px;margin-top:22px}
+  .count div{background:var(--ink);color:#fff;border-radius:12px;min-width:74px;text-align:center;padding:8px 6px}
+  .count b{display:block;font-family:"Karantina";font-size:44px;line-height:1}
+  .count span{font-size:13px;opacity:.8}
+
+  /* sections */
+  section{padding:64px 0}
+  .sec-title{font-size:clamp(48px,7vw,76px);margin-bottom:10px;text-align:center}
+  .sec-sub{text-align:center;color:var(--muted);font-size:20px;margin:0 auto 38px;max-width:40ch}
+
+  /* pain */
+  .pain{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .pain-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+  .pain img{border-radius:18px;max-width:360px;margin:auto}
+  .pain h2{font-size:clamp(44px,6vw,68px);margin-bottom:16px}
+  .pain p{font-size:20px;margin:0 0 12px}
+
+  /* program */
+  .program{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 26px 24px;position:relative;overflow:hidden}
+  .item .num{position:absolute;top:-14px;left:16px;font-family:"Karantina";font-size:120px;color:#f1f1ee;line-height:1;z-index:0}
+  .item > *{position:relative;z-index:1}
+  .tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:1px;padding:4px 10px;border-radius:6px;background:var(--ink);color:#fff;margin-bottom:12px}
+  .tag.ted{background:var(--red)}
+  .tag.drums{background:var(--orange)}
+  .item h3{font-family:"Karantina";font-size:46px;line-height:1;margin:0 0 8px}
+  .item p{margin:0;color:#333}
+  .item.feature{grid-column:1/-1;background:var(--ink);color:#fff;border:0;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center}
+  .item.feature p{color:#e8e8e8}
+  .item.feature .num{color:#262626}
+  .drums-viz{display:flex;justify-content:center;gap:10px;font-size:64px}
+
+  /* host */
+  .host{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px}
+  .host img{width:240px;height:240px;border-radius:50%}
+  .host h2{font-size:clamp(46px,6vw,64px);margin-bottom:12px}
+  .host ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+  .host li{padding-inline-start:30px;position:relative;font-weight:500}
+  .host li::before{content:"🥔";position:absolute;inset-inline-start:0}
+
+  /* for whom */
+  .who{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .who div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;font-weight:500}
+  .who b{display:block;font-family:"Karantina";font-size:34px;line-height:1;margin-bottom:6px}
+
+  /* details */
+  .details{background:var(--red);color:#fff;border-radius:28px;padding:44px 36px;text-align:center}
+  .details h2{font-size:clamp(52px,8vw,88px);margin-bottom:22px}
+  .dgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:30px}
+  .dgrid div{background:rgba(255,255,255,.12);border-radius:16px;padding:16px 10px}
+  .dgrid span{display:block;font-size:14px;opacity:.85}
+  .dgrid b{font-size:20px}
+  .details .todo{color:var(--ink)}
+  .details .btn{background:#fff;color:var(--red);box-shadow:0 8px 0 #8d0c18}
+  .details .note{margin-top:18px;font-size:15px;opacity:.9}
+
+  /* faq */
+  .faq{max-width:760px;margin:0 auto}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:left;font-size:24px;line-height:1;color:var(--red)}
+  details[open] summary::after{content:"−"}
+  details p{margin:10px 0 0;color:#333}
+
+  footer{text-align:center;padding:36px 0 110px;color:var(--muted);font-size:15px}
+  footer .display{font-size:40px;color:var(--ink)}
+
+  /* sticky mobile cta */
+  .sticky{position:fixed;inset-inline:0;bottom:0;background:rgba(251,252,250,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:10px 16px;display:none;justify-content:space-between;align-items:center;gap:12px;z-index:10}
+  .sticky .btn{padding:12px 22px;font-size:17px;box-shadow:0 5px 0 var(--red-dark)}
+  .sticky small{font-weight:700}
+
+  @media (max-width:820px){
+    body{font-size:17px}
+    .hero{padding:30px 0 20px}
+    .hero-grid,.pain-grid,.host,.item.feature{grid-template-columns:1fr}
+    .hero-art{max-width:340px;margin:0 auto;order:-1}
+    .program,.who{grid-template-columns:1fr}
+    .pain img{max-width:240px}
+    .strip small{display:block;margin:2px 0 0}
+    .dgrid{grid-template-columns:repeat(2,1fr)}
+    .host{text-align:center;padding:28px 20px}
+    .host img{margin:0 auto;width:200px;height:200px}
+    .host ul{text-align:right}
+    section{padding:48px 0}
+    .sticky{display:flex}
+    .count div{min-width:64px}
+  }
+</style>
+</head>
+<body>
+
+<div class="strip">יום שלישי · 16 בפברואר 2027 · ערב אחד שמזיז הכול <small>IMABATATA</small></div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">אירוע קהילה · ערב לנשים</span>
+      <h1 class="display">אמא בטטה <span class="live">LIVE</span></h1>
+      <p class="lead">ערב אחד של <b>השראה</b>, <b>ידע</b> ו<b class="r">תנועה</b>. לנשים שבוחרות לזוז, ולא לעצור.</p>
+      <div class="meta">
+        <span class="chip">📅 <b>16.2.2027</b> · יום שלישי</span>
+        <span class="chip">🕖 <span class="todo">שעה להשלים</span></span>
+        <span class="chip">📍 <span class="todo">מקום להשלים</span></span>
+      </div>
+      <a class="btn" href="#register">שמרי לי מקום 👈</a>
+      <div class="count" id="count" aria-label="ספירה לאחור לאירוע">
+        <div><b id="cd-d">--</b><span>ימים</span></div>
+        <div><b id="cd-h">--</b><span>שעות</span></div>
+        <div><b id="cd-m">--</b><span>דקות</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="blob"></div>
+      <img src="potato-active.jpg" alt="הבטטה של אמא בטטה עומדת על מזרן, מחייכת ופורשת ידיים">
+    </div>
+  </div>
+</header>
+
+<section class="pain">
+  <div class="wrap pain-grid">
+    <img src="potato-tired.jpg" alt="הבטטה עייפה ליד ערימת כביסה">
+    <div>
+      <h2 class="display">כשהגוף <span class="r">תקוע</span>, גם הראש תקוע</h2>
+      <p>ניסית כבר הכול. דיאטה, מנוי לחדר כושר, "מתחילה ברצינות אחרי שבת".</p>
+      <p>וכל פעם זה נגמר באותו מקום: עייפה, כבדה, בחוץ וגם בפנים.</p>
+      <p><b>הבעיה היא לא כוח הרצון. חסרים לך הכלים הנכונים וקהילה שזזה איתך.</b> זה בדיוק מה שנקבל יחד בערב הזה.</p>
+    </div>
+  </div>
+</section>
+
+<section id="program">
+  <div class="wrap">
+    <h2 class="display sec-title">מה <span class="r">מחכה</span> לך בערב</h2>
+    <p class="sec-sub">ארבעה חלקים, ערב אחד. יוצאות עם ידע, כלים ואנרגיה.</p>
+    <div class="program">
+      <article class="item">
+        <span class="num">1</span>
+        <span class="tag ted">הרצאה בסגנון TED</span>
+        <h3>תזונה</h3>
+        <p>לא עוד דיאטה. איך אוכלים נכון בתוך החיים האמיתיים של אמא: עם הילדים, העבודה והשבתות.</p>
+      </article>
+      <article class="item">
+        <span class="num">2</span>
+        <span class="tag ted">הרצאה בסגנון TED</span>
+        <h3>כושר</h3>
+        <p>תנועה שנכנסת ללו"ז, ולא עוד משימה. כמה דקות ביום שמשנות את איך שאת מרגישה.</p>
+      </article>
+      <article class="item">
+        <span class="num">3</span>
+        <span class="tag">סדנת כלים</span>
+        <h3>כלים להצלחה לאורך זמן</h3>
+        <p>איך לא לחזור לנקודת ההתחלה. כלים פשוטים להתמדה, גם כשהשבוע מתפרק.</p>
+      </article>
+      <article class="item">
+        <span class="num">4</span>
+        <span class="tag drums">חוויה</span>
+        <h3>Drums Alive 🥁</h3>
+        <p>מסיימות בתיפוף! אימון קצבי עם מקלות תיפוף על כדורי פיזיו, עם מוזיקה סוחפת. לכל רמה, בלי ניסיון קודם.</p>
+      </article>
+      <article class="item feature">
+        <div>
+          <span class="tag drums">הסיום של הערב</span>
+          <h3>בואי תרגישי איך זה מרגיש לזוז</h3>
+          <p>אחרי ההרצאות, כולנו קמות, מרימות מקלות ומתופפות יחד. אנרגיה, צחוק ושחרור של כל מה שנתקע. את התחושה הזאת לוקחות הביתה.</p>
+        </div>
+        <div class="drums-viz" aria-hidden="true">🥁🎶🥁</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="host">
+      <img src="yaara.jpg" alt="יערה, מייסדת אמא בטטה">
+      <div>
+        <h2 class="display">הייתי <span class="r">אמא בטטה</span></h2>
+        <p>נעים מאוד, אני יערה. קמתי כל בוקר כבר עייפה, וכל מעבר בין משימה למשימה הרגיש כמו לגרור את עצמי.</p>
+        <p>היום אני זזה, וחיה אחרת לגמרי. לא בזכות כוח רצון, אלא בזכות שגרה פשוטה שנכנסה לחיים.</p>
+        <ul>
+          <li>אמא לארבעה אנרגטים</li>
+          <li>ירדתי 50 קילו בשגרה, בלי דיאטות קיצוניות</li>
+          <li>900 נשים הצטרפו לאתגר הקודם שלי, בלי שקל פרסום</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="display sec-title">הערב הזה <span class="r">בשבילך</span> אם</h2>
+    <div class="who">
+      <div><b>את אמא עסוקה</b>ומרגישה שאין לך זמן לעצמך</div>
+      <div><b>ניסית כבר הכול</b>ושום דבר לא החזיק לאורך זמן</div>
+      <div><b>את רוצה לזוז</b>וצריכה כלים, השראה וחברות לדרך</div>
+    </div>
+  </div>
+</section>
+
+<section id="register">
+  <div class="wrap">
+    <div class="details">
+      <h2 class="display">שומרות לך <span style="text-decoration:underline;text-decoration-thickness:4px">מקום</span></h2>
+      <div class="dgrid">
+        <div><span>תאריך</span><b>יום שלישי, 16.2.2027</b></div>
+        <div><span>שעה</span><b class="todo">להשלים</b></div>
+        <div><span>מקום</span><b class="todo">להשלים</b></div>
+        <div><span>מחיר</span><b class="todo">להשלים</b></div>
+      </div>
+      <a class="btn" href="#" id="cta-main">להרשמה לערב 👈</a>
+      <p class="note">מספר המקומות מוגבל · מגיעות עם בגדים נוחים ובקבוק מים</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap faq">
+    <h2 class="display sec-title">שאלות <span class="r">ותשובות</span></h2>
+    <details><summary>אני לא בכושר. זה מתאים לי?</summary><p>בדיוק בשבילך. גם ה-Drums Alive מותאם לכל רמה, ואפשר לתופף גם בישיבה.</p></details>
+    <details><summary>צריך להביא משהו?</summary><p>בגדים נוחים, נעלי ספורט ובקבוק מים. את כל הציוד לתיפוף אנחנו מביאות.</p></details>
+    <details><summary>האירוע לנשים בלבד?</summary><p>כן. ערב לנשים בלבד, באווירה נעימה ומכבדת.</p></details>
+    <details><summary>אפשר להגיע עם חברה?</summary><p>בטח, ואפילו מומלץ! כל אחת נרשמת בנפרד, כדי ששתיכן תקבלו מקום.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="display">מאמא בטטה <span class="r">לבלתי ניתנת לעצירה</span></div>
+  <p>IMABATATA · אמא בטטה</p>
+</footer>
+
+<div class="sticky">
+  <small>אמא בטטה LIVE · 16.2</small>
+  <a class="btn" href="#register">שמרי לי מקום</a>
+</div>
+
+<script>
+  // Registration link: replace '#' with the real form / WhatsApp link
+  const REGISTER_URL = '#';
+  if (REGISTER_URL !== '#') document.getElementById('cta-main').href = REGISTER_URL;
+
+  // Countdown to 16.2.2027 (placeholder time 19:00 Israel time)
+  const target = new Date('2027-02-16T19:00:00+02:00').getTime();
+  const pad = n => String(n).padStart(2, '0');
+  function tick(){
+    let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    const d = Math.floor(s / 86400); s %= 86400;
+    const h = Math.floor(s / 3600); s %= 3600;
+    const m = Math.floor(s / 60);
+    document.getElementById('cd-d').textContent = d;
+    document.getElementById('cd-h').textContent = pad(h);
+    document.getElementById('cd-m').textContent = pad(m);
+  }
+  tick(); setInterval(tick, 30000);
+</script>
+</body>
+</html>
